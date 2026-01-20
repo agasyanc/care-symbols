@@ -1,0 +1,6 @@
+defcon
+fontmake
+fonttools
+glyphsLib
+pytest
+ufoProcessor==1.14.1

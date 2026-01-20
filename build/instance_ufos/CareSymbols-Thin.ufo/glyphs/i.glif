@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i" format="2">
+  <advance width="1000"/>
+  <unicode hex="0069"/>
+  <outline>
+    <contour>
+      <point x="205" y="624" type="line"/>
+      <point x="205" y="21" type="line"/>
+      <point x="808" y="21" type="line"/>
+      <point x="808" y="624" type="line"/>
+    </contour>
+    <contour>
+      <point x="805" y="0" type="curve"/>
+      <point x="216" y="0" type="line"/>
+      <point x="200" y="0"/>
+      <point x="184" y="16"/>
+      <point x="184" y="32" type="curve"/>
+      <point x="184" y="621" type="line"/>
+      <point x="184" y="638"/>
+      <point x="200" y="646"/>
+      <point x="216" y="646" type="curve"/>
+      <point x="805" y="646" type="line"/>
+      <point x="822" y="646"/>
+      <point x="830" y="638"/>
+      <point x="830" y="621" type="curve"/>
+      <point x="830" y="32" type="line"/>
+      <point x="830" y="16"/>
+      <point x="822" y="0"/>
+    </contour>
+    <contour>
+      <point x="441" y="76" type="curve"/>
+      <point x="435" y="76"/>
+      <point x="431" y="71"/>
+      <point x="431" y="77" type="curve"/>
+      <point x="431" y="563" type="line"/>
+      <point x="431" y="569"/>
+      <point x="435" y="573"/>
+      <point x="441" y="573" type="curve"/>
+      <point x="447" y="573"/>
+      <point x="451" y="569"/>
+      <point x="451" y="563" type="curve"/>
+      <point x="451" y="77" type="line"/>
+      <point x="451" y="71"/>
+      <point x="447" y="76"/>
+    </contour>
+    <contour>
+      <point x="620" y="76" type="curve"/>
+      <point x="614" y="76"/>
+      <point x="610" y="71"/>
+      <point x="610" y="77" type="curve"/>
+      <point x="610" y="563" type="line"/>
+      <point x="610" y="569"/>
+      <point x="614" y="573"/>
+      <point x="620" y="573" type="curve"/>
+      <point x="626" y="573"/>
+      <point x="630" y="569"/>
+      <point x="630" y="563" type="curve"/>
+      <point x="630" y="77" type="line"/>
+      <point x="630" y="71"/>
+      <point x="626" y="76"/>
+    </contour>
+  </outline>
+</glyph>

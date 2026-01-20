@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="OTCareSymbols-Regular.ufo" name="OTCareSymbols Regular" familyname="OTCareSymbols" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="OTCareSymbols-Bold.ufo" name="OTCareSymbols Bold" familyname="OTCareSymbols" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="OTCareSymbols Thin" familyname="OTCareSymbols" stylename="Thin" filename="instance_ufos/OTCareSymbols-Thin.ufo" stylemapfamilyname="OTCareSymbols Thin" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="OTCareSymbols Regular" familyname="OTCareSymbols" stylename="Regular" filename="instance_ufos/OTCareSymbols-Regular.ufo" stylemapfamilyname="OTCareSymbols" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="OTCareSymbols Bold" familyname="OTCareSymbols" stylename="Bold" filename="instance_ufos/OTCareSymbols-Bold.ufo" stylemapfamilyname="OTCareSymbols Bold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="OTCareSymbols Black" familyname="OTCareSymbols" stylename="Black" filename="instance_ufos/OTCareSymbols-Black.ufo" stylemapfamilyname="OTCareSymbols Black" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>
