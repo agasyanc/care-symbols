@@ -177,7 +177,7 @@ def main():
     ds_final = DesignSpaceDocument.fromfile(dst_path)
     
     # 2. Build Static TTFs from the generated UFOs
-    print("Compiling UFOs to TTFs...")
+    print("Compiling UFOs to TTFs and OTFs...")
     static_dir = os.path.join(output_dir, "static")
     os.makedirs(static_dir, exist_ok=True)
     
@@ -217,13 +217,20 @@ def main():
             "--output-path", os.path.join(static_dir, f"CareSymbols-{instance.styleName}.ttf")
         ])
 
+        run_cmd([
+            sys.executable, "-m", "fontmake",
+            "-u", ufo_path,
+            "-o", "otf",
+            "--output-path", os.path.join(static_dir, f"CareSymbols-{instance.styleName}.otf")
+        ])
+
         # 2.1 Export SVGs for this instance
         svg_dir = os.path.join(output_dir, "svg")
         print(f"Exporting SVGs to {svg_dir}...")
         export_svgs(ufo, svg_dir, postfix=instance.styleName)
 
     # 3. Build Variable Font using Instance UFOs as sources
-    print("Building Variable Font from Instance UFOs...")
+    print("Building Variable Fonts from Instance UFOs...")
     from fontTools.designspaceLib import AxisDescriptor, SourceDescriptor
     vf_ds = DesignSpaceDocument()
     vf_ds.format = "4.1"
@@ -263,13 +270,22 @@ def main():
     vf_ds_path = os.path.abspath(os.path.join(output_dir, "CareSymbols-VF.designspace"))
     vf_ds.write(vf_ds_path)
     
-    vf_output_path = os.path.join(output_dir, "variable", "CareSymbols-VF.ttf")
-    os.makedirs(os.path.dirname(vf_output_path), exist_ok=True)
+    ttf_vf_output_path = os.path.join(output_dir, "variable", "CareSymbols-VF.ttf")
+    os.makedirs(os.path.dirname(ttf_vf_output_path), exist_ok=True)
     run_cmd([
         sys.executable, "-m", "fontmake",
         "-m", vf_ds_path,
         "-o", "variable",
-        "--output-path", vf_output_path
+        "--output-path", ttf_vf_output_path
+    ])
+    
+    otf_vf_output_path = os.path.join(output_dir, "variable", "CareSymbols-VF.otf")
+    os.makedirs(os.path.dirname(otf_vf_output_path), exist_ok=True)
+    run_cmd([
+        sys.executable, "-m", "fontmake",
+        "-m", vf_ds_path,
+        "-o", "variable",
+        "--output-path", otf_vf_output_path
     ])
     
     print("Build complete.")
